@@ -171,7 +171,6 @@ Point1 {
 
 ```
 gettoolpath,{Pj1},{Pj2},{Pj3},{Pj4},{Pj5},{Pj6},{Px},{Py},{Pz},{Pu},{Pv},{Pw}
-
 ```
 where {Pj1},{Pj2},{Pj3},{Pj4},{Pj5},{Pj6},{Px},{Py},{Pz},{Pu},{Pv},{Pw} is the robot current position for all the joints and axis for robot singularity checking.
 
