@@ -199,7 +199,7 @@ Move,100.000,200.000,300.000,0.000,180.000,0.000
 ## Robot → Middleware ACK Format
 
 ```
-Ack,<id>,X,Y,Z,U,V,W
+Ack,Move,X,Y,Z,U,V,W
 ```
 
 The middleware verifies:
